@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#182f3a"/><text x="32" y="43" font-family="Georgia,serif" font-size="30" text-anchor="middle" fill="#fff">KS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Front-view agricultural spray drone with two dotted spray jets"><rect width="64" height="64" rx="13" fill="#182f3a"/>
+<g fill="none" stroke="#f4faf8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 24h40M25 24l3-6h8l3 6M26 25h12l-2 12h-8zM24 34l-3 6h-6m25-6 3 6h6"/>
+<ellipse cx="12" cy="20" rx="7" ry="2.5"/><ellipse cx="52" cy="20" rx="7" ry="2.5"/>
+</g><g transform="translate(18 42) scale(0.95)" fill="none" stroke="#68dfbd" stroke-width="2.8" stroke-linecap="round"><path d="M-2 2l-1 3m5-3 1 3M-5 10l-1 3m6-3v3m5-3 1 3"/></g><g transform="translate(46 42) scale(0.95)" fill="none" stroke="#68dfbd" stroke-width="2.8" stroke-linecap="round"><path d="M-2 2l-1 3m5-3 1 3M-5 10l-1 3m6-3v3m5-3 1 3"/></g></svg>
