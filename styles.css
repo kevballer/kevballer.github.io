@@ -81,6 +81,38 @@ h3 { font-size: 1.2rem; line-height: 1.4; margin-bottom: .7rem; }
 .presentation .year { color: var(--accent); font-weight: 700; }
 .presentation h3, .presentation h4 { font-size: 1rem; line-height: 1.5; margin: 0 0 .35rem; font-weight: 650; }
 .presentation p { color: var(--muted); font-size: .875rem; margin: 0; }
+.photo-presentations-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(168px, 216px);
+  gap: clamp(1.25rem, 4vw, 3rem);
+  align-items: start;
+  margin-top: 3rem;
+  scroll-margin-top: 6rem;
+}
+.photo-presentations-layout .subheading { margin-top: 0; }
+.lightning-figure {
+  position: relative;
+  width: 100%;
+  max-width: 216px;
+  aspect-ratio: 401 / 599;
+  margin: 0;
+  overflow: hidden;
+  border-radius: .6rem;
+  background: #e5ebe8;
+}
+/* Frame the 401 × 599 pixel photo at (468, 5) in the 1555 × 2200 magazine page. */
+.lightning-figure img {
+  position: absolute;
+  width: 387.7805%;
+  max-width: none;
+  height: auto;
+  left: -116.7082%;
+  top: -.8347%;
+  display: block;
+}
+@media (max-width: 750px) {
+  .photo-presentations-layout { grid-template-columns: 1fr; }
+}
 .teaching-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 3.5rem; }
 .teaching-item p { color: var(--muted); margin-bottom: 0; }
 .service-note { max-width: 50rem; margin-top: 2rem; padding-left: 1.3rem; border-left: 2px solid #aac8bf; color: var(--muted); }
