@@ -91,7 +91,6 @@ h3 { font-size: 1.2rem; line-height: 1.4; margin-bottom: .7rem; }
 }
 .photo-presentations-layout .subheading { margin-top: 0; }
 .lightning-figure {
-  position: relative;
   width: 100%;
   max-width: 216px;
   aspect-ratio: 401 / 599;
@@ -100,14 +99,9 @@ h3 { font-size: 1.2rem; line-height: 1.4; margin-bottom: .7rem; }
   border-radius: .6rem;
   background: #e5ebe8;
 }
-/* Frame the 401 × 599 pixel photo at (468, 5) in the 1555 × 2200 magazine page. */
 .lightning-figure img {
-  position: absolute;
-  width: 387.7805%;
-  max-width: none;
+  width: 100%;
   height: auto;
-  left: -116.7082%;
-  top: -.8347%;
   display: block;
 }
 @media (max-width: 750px) {
